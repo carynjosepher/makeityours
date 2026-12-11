@@ -58,10 +58,10 @@ const IMG={"badge-bellini-bouquet.png": "data:image/png;base64,iVBORw0KGgoAAAANS
 const B={'Sweet Bloom':'badge-sweet-bloom.png','Sunlit Bouquet':'badge-sunlit-bouquet.png','Golden Hour':'badge-golden-hour.png','Clean Woods':'badge-clean-woods.png','Bellini Bouquet':'badge-bellini-bouquet.png','Fresh Picked':'badge-fresh-picked.png','Quiet Morning':'badge-quiet-morning.png','Peaches & Cream':'badge-peaches-cream.png','Evening Glow':'badge-evening-glow.png'};
 const T={'#d9bd16':'#9a8200','#e8740c':'#c75f00','#8cbbd0':'#3f87a8'};
 const $=id=>document.getElementById(id);let sel=[];
-try{sel=(JSON.parse(localStorage.getItem('sets'))||[]).filter(k=>S[k]).slice(-2)}catch(e){}
+
 for(const[k,v]of Object.entries(S)){const b=document.createElement('button');b.className='pick s-'+k;b.dataset.k=k;b.style.setProperty('--c',v.c);
 b.innerHTML=`<img src="${IMG[k+'.jpg']}" alt="${v.n}">${v.v.map(([c])=>`<span class="dot" style="--c:${c}"></span>`).join('')}<span class="pn">${v.n}</span>`;
-b.onclick=()=>{sel=sel.includes(k)?sel.filter(x=>x!==k):[...sel,k].slice(-2);try{localStorage.setItem('sets',JSON.stringify(sel))}catch(e){}draw()};$('picks').append(b)}
+b.onclick=()=>{sel=sel.includes(k)?sel.filter(x=>x!==k):[...sel,k].slice(-2);draw()};$('picks').append(b)}
 function draw(){document.querySelectorAll('.pick').forEach(b=>b.setAttribute('aria-pressed',sel.includes(b.dataset.k)));
 const keys=sel.length?sel:Object.keys(S);
 $('sets').innerHTML=keys.map(k=>{const v=S[k];return`<div class="set s-${k}" style="--c:${v.c}"><h3><img class="hd" src="${IMG['head-'+k+'.jpg']}" width="1200" height="400" alt="${v.n}. ${v.d}"></h3><ul>${v.s.map((s,i)=>`<li><span class="dot" style="--c:${v.v[i][0]}"></span><div><b>${s}</b><small>${v.v[i][1]} dot · ${N[s]}</small></div></li>`).join('')}</ul></div>`}).join('');
