@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mix Your Signature Scent</title>
+<meta name="claude:search" content="A holiday perfume blending guide for take-home scent kits. Tap your scent sets to see what is in them and which recipes you can mix, with how-to-mix steps. Festive red, green and cream design.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Lobster&family=Instrument+Serif:ital@0;1&family=Dancing+Script:wght@700&family=Caveat:wght@700&family=Quicksand:wght@500;700&family=Fraunces:opsz,wght@9..144,300;9..144,600&family=Poppins:wght@400;600&display=swap">
+<style>
+html{scroll-behavior:smooth}body{margin:0;background:#fbf6ee;color:#3d3532;font:16px/1.5 Poppins,system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:0 16px 40px}h1,h2{font-family:'Mountains of Christmas',cursive;color:#c4101c;text-align:center;line-height:1.15;margin:0 0 12px}h1{font-size:2.4rem;padding-top:22px}h2{font-size:2rem}
+section{scroll-margin-top:62px;margin-top:26px}.box{background:#fff;border:3px solid #c4101c;box-shadow:0 0 0 4px #7cc48a;border-radius:18px;padding:18px;margin:0 4px 16px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body><main>
+<h1 style="padding:0;margin:0 -16px 4px"><img src="header.png" width="1200" height="450" alt="Make It Yours, 2026. Gals That Brunch San Diego" style="display:block;width:100%;height:auto"></h1>
+<style>nav{position:sticky;top:0;background:#fbf6ee;display:flex;gap:8px;padding:10px 0;z-index:2}nav a{flex:1;text-align:center;padding:8px 4px;border-radius:99px;background:#1f5c36;color:#fff;text-decoration:none;font-weight:600;font-size:.85rem}</style>
+<nav><a href="#mix">How to Mix</a><a href="#scents">My Scents</a><a href="#recipes">Recipes</a></nav>
+
+<style>ol{padding-left:20px;margin:0}li{margin-bottom:8px}.tip{color:#c4101c;font-weight:600;text-align:center;margin:12px 0 0}.safe{background:#c4101c;color:#fff;border-radius:12px;padding:9px 14px;text-align:center;font-size:.8rem;font-weight:600;margin:0 14px}.safe strong{display:block;font-size:.95rem;margin-bottom:2px}</style>
+<section id="mix"><img src="mix-box.png" width="1272" height="866" alt="How To Mix. Remove the sprayer from your perfume bottle. Use your pipette to add a little at a time, starting with 5 to 10 drops of one scent. Cap, shake gently and smell. Add more, or add another scent. Stop when you love it. Keep leftover vials to layer on your wrists." style="display:block;width:calc(100% + 24px);height:auto;margin:0 -12px 12px">
+<p class="safe"><strong>⚠️ Contains alcohol</strong>Keep away from flame and patch-test on your inner wrist before wearing.</p></section>
+
+<style>
+.hint{text-align:center;margin:0 0 12px}.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pick{border:3px solid transparent;border-radius:14px;background:#fff;padding:0 0 8px;overflow:hidden;font:600 .8rem Poppins,sans-serif;color:inherit;cursor:pointer}
+.pick img{width:100%;height:86px;object-fit:contain;display:block;margin-bottom:6px}.pick[aria-pressed=true]{border-color:var(--c);box-shadow:0 3px 12px #0003}
+.dot{display:inline-block;width:14px;height:14px;box-shadow:0 0 0 1px #0003;border-radius:50%;background:var(--c);vertical-align:-2px;margin-right:5px;flex:none}
+.set{background:#fff;border-radius:16px;border-top:8px solid var(--c);padding:14px 16px;margin-top:14px}.set h3{margin:0}.set p{margin:4px 0 10px}
+.set ul{list-style:none;padding:0;margin:0}.set li{display:flex;align-items:baseline}.set li .dot{margin-right:10px}.set small{display:block;color:#6d625d}
+</style>
+<style>.set,.pick{font-family:Quicksand,system-ui,sans-serif;font-weight:500}.set h3{font-size:2.1rem;line-height:1.2;text-align:center;font-weight:400}.set>p{text-align:center;font-style:italic;font-family:Fraunces,Georgia,serif}
+.set small{font-size:.85rem}.set{overflow:hidden}.set h3 .hd{display:block;width:calc(100% + 32px);max-width:none;height:auto;margin:-14px -16px 12px}.pn{display:block;font-size:1.2rem;line-height:1.15;margin-top:4px}
+.s-latte h3,.s-latte .pn{font-family:Lobster,cursive;color:#6b4226}.s-flower h3,.s-flower .pn{font-family:'Dancing Script',cursive;font-weight:700;color:#c4101c}.s-mimosa h3,.s-mimosa .pn{font-family:Caveat,cursive;font-weight:700;color:#b35c00}.s-mimosa h3{font-size:2.4rem}</style>
+<section id="scents"><h2>My Scents</h2><p class="hint">Select Your Sets To See Your Scents and Get Custom Scent Recipes</p>
+<div class="picks" id="picks"></div><div id="sets"></div></section>
+
+<style>.garland{display:flex;align-items:center;justify-content:center;gap:6px;font-size:2.6rem}.garland svg{width:100px;flex:0 1 100px;min-width:0;height:auto}</style>
+<style>.r{background:#fff;border:1px solid #ead9b8;border-radius:18px;padding:20px 14px;margin-top:14px;text-align:center}
+.r h3,.r .ing{font-family:Fraunces,Georgia,serif}.r h3{margin:0;color:#8a4b0f;text-transform:uppercase;font-size:1.7rem;line-height:1.1;font-weight:600}.r em{display:block;color:#3a6b35;font-style:normal;font-weight:600;margin-top:4px}
+.r .badge{display:block;margin:auto;width:210px;max-width:100%}.r ul{list-style:none;padding:0;margin:12px 0 0}.r li.ing{margin-top:14px;font-size:1.45rem;font-weight:600;line-height:1.2}
+.sets{display:block;font:.7rem Poppins,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#222;margin-top:4px}
+.sets span{display:inline-block;margin:0 4px}
+.r ul.three{column-gap:12px;display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start}.three li.ing{flex:1 1 0;min-width:0;font-size:1.15rem}
+.three li:nth-child(3){flex-basis:100%}.three .sets span{margin:0 2px}</style>
+<section id="recipes"><h2 class="garland"><svg viewBox="-14 -18 120 82" aria-hidden="true"><path d="M4 30Q40 52 92 32" fill="none" stroke="#1f5c36" stroke-width="3" stroke-linecap="round"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#3fa34d" transform="translate(36 42) rotate(168)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(36 42) rotate(168)"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#12803c" transform="translate(40 42) rotate(208)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(40 42) rotate(208)"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#5cb86a" transform="translate(82 32) rotate(202)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(82 32) rotate(202)"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#12803c" transform="translate(82 32) rotate(148)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(82 32) rotate(148)"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#3fa34d" transform="translate(82 32) rotate(-100)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(82 32) rotate(-100)"/><circle cx="80" cy="29" r="8" fill="#d3101c"/><circle cx="78" cy="27" r="1.8" fill="#fff" opacity=".8"/><circle cx="91" cy="38" r="7" fill="#f0343c"/><circle cx="89" cy="36" r="1.8" fill="#fff" opacity=".8"/><circle cx="79" cy="43" r="6.5" fill="#a80812"/><circle cx="77" cy="41" r="1.8" fill="#fff" opacity=".8"/></svg><span>Recipes</span><svg viewBox="-14 -18 120 82" aria-hidden="true" style="transform:scaleX(-1)"><path d="M4 30Q40 52 92 32" fill="none" stroke="#1f5c36" stroke-width="3" stroke-linecap="round"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#3fa34d" transform="translate(36 42) rotate(168)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(36 42) rotate(168)"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#12803c" transform="translate(40 42) rotate(208)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(40 42) rotate(208)"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#5cb86a" transform="translate(82 32) rotate(202)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(82 32) rotate(202)"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#12803c" transform="translate(82 32) rotate(148)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(82 32) rotate(148)"/><path d="M0 0Q8-3 10-11Q16-6 22-13Q27-6 34-10Q37-3 46 0Q37 3 34 10Q27 6 22 13Q16 6 10 11Q8 3 0 0Z" fill="#3fa34d" transform="translate(82 32) rotate(-100)"/><path d="M4 0H38" stroke="#8fd09a" stroke-width="1.5" transform="translate(82 32) rotate(-100)"/><circle cx="80" cy="29" r="8" fill="#d3101c"/><circle cx="78" cy="27" r="1.8" fill="#fff" opacity=".8"/><circle cx="91" cy="38" r="7" fill="#f0343c"/><circle cx="89" cy="36" r="1.8" fill="#fff" opacity=".8"/><circle cx="79" cy="43" r="6.5" fill="#a80812"/><circle cx="77" cy="41" r="1.8" fill="#fff" opacity=".8"/></svg></h2><p class="hint" id="rh"></p><div id="list" aria-live="polite"></div></section>
+<img src="with-love.png" alt="With love, the gals" style="display:block;width:55%;max-width:230px;margin:26px auto 0;filter:drop-shadow(0 3px 8px #0003)">
+</main>
+<script>
+const S={latte:{n:'Latte Weather',c:'#0097b2',v:[['#43307c','Purple'],['#0a0f6e','Dark blue'],['#77797c','Grey']],d:'Cozy, creamy and a little sweet, like the first sip on a slow morning.',s:['Vanilla','Beautiful Life','Sandalwood']},
+flower:{n:'Flower Bar',c:'#004aad',v:[['#8cbbd0','Light blue'],['#3f7d14','Green'],['#6d8c0c','Lime']],d:'Soft petals, fresh greenery and a touch of tea. Build your own bouquet.',s:['Beautiful Life','Jasmine','White Tea & Citrus']},
+mimosa:{n:'Mimosa Hour',c:'#8c52ff',v:[['#c52f86','Pink'],['#d9bd16','Yellow'],['#e8740c','Orange']],d:'Sunny, sparkling and fresh, with a little citrus fizz.',s:['Sicilian Mirage','White Tea & Citrus','Nectarine Blossom']}};
+const N={'Vanilla':'Sweet, creamy, warm','Beautiful Life':'Sweet, soft floral','Sandalwood':'Smooth, woody, warm','Jasmine':'Rich, heady floral','White Tea & Citrus':'Clean, crisp, light','Sicilian Mirage':'Bright, sunny, fresh','Nectarine Blossom':'Juicy, sweet, soft'};
+const R=[['Golden Hour','Sweet and sunny','Vanilla','Sicilian Mirage'],['Clean Woods','Fresh and calm','Sandalwood','White Tea & Citrus'],['Peaches & Cream','Sweet, creamy, cozy','Vanilla','Nectarine Blossom'],
+['Sweet Bloom','Soft, creamy floral','Beautiful Life','Jasmine','Vanilla'],['Evening Glow','Deep, warm, rich','Beautiful Life','Sandalwood'],['Quiet Morning','Clean, woody, floral','Sandalwood','Jasmine','White Tea & Citrus'],
+['Fresh Picked','Airy and zesty','Jasmine','White Tea & Citrus','Sicilian Mirage'],['Sunlit Bouquet','Bright, floral center','Beautiful Life','Sicilian Mirage'],['Bellini Bouquet','Juicy, floral, sparkling','Jasmine','Nectarine Blossom','Sicilian Mirage']];
+const B={'Sweet Bloom':'badge-sweet-bloom.png','Sunlit Bouquet':'badge-sunlit-bouquet.png','Golden Hour':'badge-golden-hour.png','Clean Woods':'badge-clean-woods.png','Bellini Bouquet':'badge-bellini-bouquet.png','Fresh Picked':'badge-fresh-picked.png','Quiet Morning':'badge-quiet-morning.png','Peaches & Cream':'badge-peaches-cream.png','Evening Glow':'badge-evening-glow.png'};
+const T={'#d9bd16':'#9a8200','#e8740c':'#c75f00','#8cbbd0':'#3f87a8'};
+const $=id=>document.getElementById(id);let sel=[];
+try{sel=(JSON.parse(localStorage.getItem('sets'))||[]).filter(k=>S[k]).slice(-2)}catch(e){}
+for(const[k,v]of Object.entries(S)){const b=document.createElement('button');b.className='pick s-'+k;b.dataset.k=k;b.style.setProperty('--c',v.c);
+b.innerHTML=`<img src="${k}.jpg" alt="${v.n}">${v.v.map(([c])=>`<span class="dot" style="--c:${c}"></span>`).join('')}<span class="pn">${v.n}</span>`;
+b.onclick=()=>{sel=sel.includes(k)?sel.filter(x=>x!==k):[...sel,k].slice(-2);try{localStorage.setItem('sets',JSON.stringify(sel))}catch(e){}draw()};$('picks').append(b)}
+function draw(){document.querySelectorAll('.pick').forEach(b=>b.setAttribute('aria-pressed',sel.includes(b.dataset.k)));
+const keys=sel.length?sel:Object.keys(S);
+$('sets').innerHTML=keys.map(k=>{const v=S[k];return`<div class="set s-${k}" style="--c:${v.c}"><h3><img class="hd" src="head-${k}.jpg" width="1200" height="400" alt="${v.n}. ${v.d}"></h3><ul>${v.s.map((s,i)=>`<li><span class="dot" style="--c:${v.v[i][0]}"></span><div><b>${s}</b><small>${v.v[i][1]} dot · ${N[s]}</small></div></li>`).join('')}</ul></div>`}).join('');
+const have=new Set(keys.flatMap(k=>S[k].s));
+const list=R.filter(r=>{const i=r.slice(2);return sel.length==1?i.some(x=>have.has(x)):i.every(x=>have.has(x))});
+$('rh').textContent=sel.length==2?`Made for your ${S[sel[0]].n} + ${S[sel[1]].n} sets.`:sel.length?'Tap your second set above to see only what you can make.':'Tap your two sets above to see only your recipes.';
+$('list').innerHTML=list.map(([n,d,...i])=>{const head=B[n]?`<img class="badge" src="${B[n]}" alt="${n}. ${d}">`:`<h3>${n}</h3><em>${d}</em>`;
+const from=sel.length==2?sel:Object.keys(S);
+return`<div class="r">${head}<ul class="${i.length==3?'three':''}">${i.map(x=>{const src=from.filter(k=>S[k].s.includes(x)),tag=k=>{const c=S[k].v[S[k].s.indexOf(x)][0];return T[c]||c};
+return`<li class="ing" style="color:#3d3532">${x}<span class="sets">${src.map(k=>`<span style="color:${tag(k)};font-weight:600">${S[k].n}</span>`).join('or')}</span></li>`}).join('')}</ul></div>`}).join('')}
+draw();
+</script></body></html>
